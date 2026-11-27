@@ -9,6 +9,7 @@ import { SocialLinksForm } from '@/components/features/user/profile/social-links
 import { ChangeEmailForm } from '@/components/features/user/account/ChangeEmailForm'
 import { ChangePasswordForm } from '@/components/features/user/account/ChangePasswordForm'
 import { WrapperTOTP } from '@/components/features/user/account/totp/WrapperTOTP'
+import { DeactivateCard } from '@/components/features/user/account/DeactivateCard'
 
 export function UserSettings() {
 	const t = useTranslations('dashboard.settings')
@@ -54,6 +55,9 @@ export function UserSettings() {
 						<Heading title={t('account.header.securityHeading')}
 						         description={t('account.header.securityDescription')} />
 						<WrapperTOTP />
+						<Heading title={t('account.header.deactivationHeading')}
+						         description={t('account.header.deactivationDescription')} />
+						<DeactivateCard />
 					</div>
 				</TabsContent>
 				<TabsContent value="appearance">3</TabsContent>

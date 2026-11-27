@@ -105,6 +105,19 @@
 			"submitButton": "Set new password",
 			"successMessage": "Password successfully changed",
 			"errorMessage": "Error when setting a new password"
+		},
+		"deactivate": {
+			"heading": "Account deactivation",
+			"backButtonLabel": "Go to dashboard",
+			"pinLabel": "6-digit code",
+			"pinDescription": "A code has been sent to your email. If you have enabled Telegram notifications, we have also sent the code there.",
+			"emailLabel": "Email",
+			"emailDescription": "The email address you provided during registration",
+			"passwordLabel": "Password",
+			"passwordDescription": "The password you provided during registration",
+			"submitButton": "Deactivate",
+			"successMessage": "You have successfully deactivated your account",
+			"errorMessage": "An error occurred during deactivation"
 		}
 	},
 	"dashboard": {
@@ -231,7 +244,7 @@
 							"heading": "Confirm deactivation",
 							"message": "Are you sure you want to deactivate your account? You can only restore access within 7 days."
 						},
-						"deactivateButton": "Deactivate"
+						"button": "Deactivate"
 					}
 				}
 			}
