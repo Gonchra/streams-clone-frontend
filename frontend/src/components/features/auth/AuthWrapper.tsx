@@ -3,6 +3,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import Image from 'next/image'
 import { Button } from '@/components/ui/common/button'
 import Link from 'next/link'
+import { LogoImage } from '@/components/images/LogoImage'
 
 interface AuthWrapperProps {
 	heading: string
@@ -15,12 +16,7 @@ export function AuthWrapper({children, heading, backButtonLabel, backButtonHref}
 		<div className='flex h-full items-center justify-center'>
 			<Card className='w-112.5'>
 				<CardHeader className='flex  items-center justify-center gap-x-4'>
-					<Image
-						src='/images/logo.svg'
-						alt="Streams"
-						width={40}
-						height={40}
-					/>
+					<LogoImage />
 					<CardTitle>
 						{heading}
 					</CardTitle>

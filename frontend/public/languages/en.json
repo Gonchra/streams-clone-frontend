@@ -247,6 +247,29 @@
 						"button": "Deactivate"
 					}
 				}
+			},
+			"appearance": {
+				"header": {
+					"heading": "Appearance",
+					"description": "Customize the look of the website interface to your preference. Choose a theme and language that make your experience more comfortable."
+				},
+				"theme": {
+					"heading": "Change theme",
+					"description": "You can select a dark or light theme for the website interface.",
+					"successMessage": "Website theme updated successfully.",
+					"errorMessage": "An error occurred while changing the website theme."
+				},
+				"language": {
+					"heading": "Website language",
+					"description": "Select the language to be used on the website",
+					"selectPlaceholder": "Select a language",
+					"successMessage": "Website language successfully changed",
+					"errorMessage": "Error changing the website language"
+				},
+				"color": {
+					"heading": "Accent color",
+					"description": "Choose an accent color for the interface"
+				}
 			}
 		}
 	},

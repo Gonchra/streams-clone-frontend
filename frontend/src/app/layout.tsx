@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import { Geist } from 'next/font/google'
 import '../styles/globals.css'
+import '../styles/themes.css'
 import { ApolloClientProvider } from '@/providers/ApolloClientProvider'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages } from 'next-intl/server'
 import { ThemeProvider } from '@/providers/ThemeProvider'
 import { Toaster } from '@/components/ui/common/sonner'
+import { ColorSwitcher } from '@/components/ui/elements/ColorSwitcher'
 
 const geistSans = Geist({
 	variable: '--font-geist-sans',
@@ -30,6 +32,7 @@ export default async function RootLayout({
 		<body
 			className={`${geistSans.variable} antialiased`}
 		>
+		<ColorSwitcher />
 		<ApolloClientProvider>
 			<NextIntlClientProvider messages={messages}>
 				<ThemeProvider
