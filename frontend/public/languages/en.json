@@ -270,6 +270,22 @@
 					"heading": "Accent color",
 					"description": "Choose an accent color for the interface"
 				}
+			},
+			"notifications": {
+				"header": {
+					"heading": "Notifications",
+					"description": "Configure how you would like to receive notifications from Streams. You will be notified when channels you follow go live, as well as when you gain new followers."
+				},
+				"siteNotifications": {
+					"heading": "Site notifications",
+					"description": "If you disable site notifications, you will not receive alerts about new followers on your channel or new live streams."
+				},
+				"telegramNotifications": {
+					"heading": "Telegram notifications",
+					"description": "If you enable Telegram notifications, your Streams account will be linked to your Telegram account. You will then receive messages regarding new followers, new live streams, password resets, and two-factor authentication codes."
+				},
+				"successMessage": "Notification settings updated successfully",
+				"errorMessage": "An error occurred while updating notification settings"
 			}
 		}
 	},

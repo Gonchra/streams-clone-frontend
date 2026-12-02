@@ -13,6 +13,9 @@ import { DeactivateCard } from '@/components/features/user/account/DeactivateCar
 import { ChangeThemeForm } from '@/components/features/user/appearance/ChangeThemeForm'
 import { ChangeLanguageForm } from '@/components/features/user/appearance/ChangeLanguageForm'
 import { ChangeColorForm } from '@/components/features/user/appearance/ChangeColorForm'
+import {
+	ChangeNotificationsSettingsForm
+} from '@/components/features/user/notifications/ChangeNotificationsSettingsForm'
 
 export function UserSettings() {
 	const t = useTranslations('dashboard.settings')
@@ -71,7 +74,12 @@ export function UserSettings() {
 						<ChangeColorForm />
 					</div>
 				</TabsContent>
-				<TabsContent value="notifications">4</TabsContent>
+				<TabsContent value="notifications">
+					<div className="mt-5 space-y-6">
+						<Heading title={t('notifications.header.heading')} description={t('notifications.header.description')} />
+						<ChangeNotificationsSettingsForm />
+					</div>
+				</TabsContent>
 				<TabsContent value="sessions">5</TabsContent>
 			</Tabs>
 		</div>
