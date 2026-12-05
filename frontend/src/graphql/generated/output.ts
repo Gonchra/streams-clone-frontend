@@ -5,7 +5,7 @@
  */
 
 import { useQuery, useMutation, useSubscription } from '@apollo/client/react'
-import { ChangeEmailDocument, ChangeEmailMutation, ChangeEmailMutationVariables, ChangeNotificationSettingsDocument, ChangeNotificationSettingsMutation, ChangeNotificationSettingsMutationVariables, ChangePasswordDocument, ChangePasswordMutation, ChangePasswordMutationVariables, ChangeProfileAvatarDocument, ChangeProfileAvatarMutation, ChangeProfileAvatarMutationVariables, ChangeProfileInfoDocument, ChangeProfileInfoMutation, ChangeProfileInfoMutationVariables, ClearSessionCookieDocument, ClearSessionCookieMutation, ClearSessionCookieMutationVariables, CreateSocialLinkDocument, CreateSocialLinkMutation, CreateSocialLinkMutationVariables, CreateUserDocument, CreateUserMutation, CreateUserMutationVariables, DeactivateAccountDocument, DeactivateAccountMutation, DeactivateAccountMutationVariables, DisableTotpDocument, DisableTotpMutation, DisableTotpMutationVariables, EnableTotpDocument, EnableTotpMutation, EnableTotpMutationVariables, FindNotificationsByUserDocument, FindNotificationsByUserQuery, FindNotificationsByUserQueryVariables, FindNotificationsUnreadCountDocument, FindNotificationsUnreadCountQuery, FindNotificationsUnreadCountQueryVariables, FindProfileDocument, FindProfileQuery, FindProfileQueryVariables, FindRecommendedChannelsDocument, FindRecommendedChannelsQuery, FindRecommendedChannelsQueryVariables, FindSocialLinksDocument, FindSocialLinksQuery, FindSocialLinksQueryVariables, GenerateTotpSecretDocument, GenerateTotpSecretQuery, GenerateTotpSecretQueryVariables, LoginUserDocument, LoginUserMutation, LoginUserMutationVariables, LogoutUserDocument, LogoutUserMutation, LogoutUserMutationVariables, NewPasswordDocument, NewPasswordMutation, NewPasswordMutationVariables, RemoveProfileAvatarDocument, RemoveProfileAvatarMutation, RemoveProfileAvatarMutationVariables, RemoveSocialLinkDocument, RemoveSocialLinkMutation, RemoveSocialLinkMutationVariables, ReorderSocialLinksDocument, ReorderSocialLinksMutation, ReorderSocialLinksMutationVariables, ResetPasswordDocument, ResetPasswordMutation, ResetPasswordMutationVariables, UpdateSocialLinkDocument, UpdateSocialLinkMutation, UpdateSocialLinkMutationVariables, VerifyAccountDocument, VerifyAccountMutation, VerifyAccountMutationVariables } from '@/gql/graphql'
+import { ChangeEmailDocument, ChangeEmailMutation, ChangeEmailMutationVariables, ChangeNotificationSettingsDocument, ChangeNotificationSettingsMutation, ChangeNotificationSettingsMutationVariables, ChangePasswordDocument, ChangePasswordMutation, ChangePasswordMutationVariables, ChangeProfileAvatarDocument, ChangeProfileAvatarMutation, ChangeProfileAvatarMutationVariables, ChangeProfileInfoDocument, ChangeProfileInfoMutation, ChangeProfileInfoMutationVariables, ClearSessionCookieDocument, ClearSessionCookieMutation, ClearSessionCookieMutationVariables, CreateSocialLinkDocument, CreateSocialLinkMutation, CreateSocialLinkMutationVariables, CreateUserDocument, CreateUserMutation, CreateUserMutationVariables, DeactivateAccountDocument, DeactivateAccountMutation, DeactivateAccountMutationVariables, DisableTotpDocument, DisableTotpMutation, DisableTotpMutationVariables, EnableTotpDocument, EnableTotpMutation, EnableTotpMutationVariables, FindCurrentSessionDocument, FindCurrentSessionQuery, FindCurrentSessionQueryVariables, FindNotificationsByUserDocument, FindNotificationsByUserQuery, FindNotificationsByUserQueryVariables, FindNotificationsUnreadCountDocument, FindNotificationsUnreadCountQuery, FindNotificationsUnreadCountQueryVariables, FindProfileDocument, FindProfileQuery, FindProfileQueryVariables, FindRecommendedChannelsDocument, FindRecommendedChannelsQuery, FindRecommendedChannelsQueryVariables, FindSessionsByUserDocument, FindSessionsByUserQuery, FindSessionsByUserQueryVariables, FindSocialLinksDocument, FindSocialLinksQuery, FindSocialLinksQueryVariables, GenerateTotpSecretDocument, GenerateTotpSecretQuery, GenerateTotpSecretQueryVariables, LoginUserDocument, LoginUserMutation, LoginUserMutationVariables, LogoutUserDocument, LogoutUserMutation, LogoutUserMutationVariables, NewPasswordDocument, NewPasswordMutation, NewPasswordMutationVariables, RemoveProfileAvatarDocument, RemoveProfileAvatarMutation, RemoveProfileAvatarMutationVariables, RemoveSessionDocument, RemoveSessionMutation, RemoveSessionMutationVariables, RemoveSocialLinkDocument, RemoveSocialLinkMutation, RemoveSocialLinkMutationVariables, ReorderSocialLinksDocument, ReorderSocialLinksMutation, ReorderSocialLinksMutationVariables, ResetPasswordDocument, ResetPasswordMutation, ResetPasswordMutationVariables, UpdateSocialLinkDocument, UpdateSocialLinkMutation, UpdateSocialLinkMutationVariables, VerifyAccountDocument, VerifyAccountMutation, VerifyAccountMutationVariables } from '@/gql/graphql'
 
 // ============ AUTH ============
 
@@ -165,6 +165,15 @@ export function useRemoveProfileAvatarMutation(baseOptions?: any) {
 }
 
 /**
+ * Hook for `RemoveSession` mutation.
+ * @see {@link https://www.apollographql.com/docs/react/data/mutations/}
+ * @param baseOptions - MutationOptions for useMutation.
+ */
+export function useRemoveSessionMutation(baseOptions?: any) {
+  return useMutation<RemoveSessionMutation, RemoveSessionMutationVariables>(RemoveSessionDocument, baseOptions)
+}
+
+/**
  * Hook for `RemoveSocialLink` mutation.
  * @see {@link https://www.apollographql.com/docs/react/data/mutations/}
  * @param baseOptions - MutationOptions for useMutation.
@@ -192,6 +201,15 @@ export function useUpdateSocialLinkMutation(baseOptions?: any) {
 }
 
 /**
+ * Hook for `FindCurrentSession` query.
+ * @see {@link https://www.apollographql.com/docs/react/data/queries/}
+ * @param baseOptions - WatchQueryOptions for useQuery.
+ */
+export function useFindCurrentSessionQuery(baseOptions?: any) {
+  return useQuery<FindCurrentSessionQuery, FindCurrentSessionQueryVariables>(FindCurrentSessionDocument, baseOptions)
+}
+
+/**
  * Hook for `FindNotificationsByUser` query.
  * @see {@link https://www.apollographql.com/docs/react/data/queries/}
  * @param baseOptions - WatchQueryOptions for useQuery.
@@ -216,6 +234,15 @@ export function useFindNotificationsUnreadCountQuery(baseOptions?: any) {
  */
 export function useFindProfileQuery(baseOptions?: any) {
   return useQuery<FindProfileQuery, FindProfileQueryVariables>(FindProfileDocument, baseOptions)
+}
+
+/**
+ * Hook for `FindSessionsByUser` query.
+ * @see {@link https://www.apollographql.com/docs/react/data/queries/}
+ * @param baseOptions - WatchQueryOptions for useQuery.
+ */
+export function useFindSessionsByUserQuery(baseOptions?: any) {
+  return useQuery<FindSessionsByUserQuery, FindSessionsByUserQueryVariables>(FindSessionsByUserDocument, baseOptions)
 }
 
 /**

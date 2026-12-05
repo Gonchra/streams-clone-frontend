@@ -1,0 +1,20 @@
+query FindSessionsByUser {
+    findSessionsByUser {
+       id
+        createdAt
+        metadata {
+            location {
+                country
+                city
+                latitude
+                longitude
+            }
+            device {
+                browser
+                os
+                type
+            }
+            ip
+        }
+    }
+}

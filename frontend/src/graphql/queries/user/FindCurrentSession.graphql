@@ -1,0 +1,20 @@
+query FindCurrentSession {
+    findCurrentSession {
+        id
+        createdAt
+        metadata {
+            location {
+                country
+                city
+                latitude
+                longitude
+            }
+            device {
+                browser
+                os
+                type
+            }
+            ip
+        }
+    }
+}
