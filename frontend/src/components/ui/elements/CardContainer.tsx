@@ -5,7 +5,7 @@ import { IconType } from 'react-icons'
 
 interface CardContainerProps {
 	heading: string
-	description: string
+	description?: string
 	Icon?: IconType | LucideIcon
 	rightContent?: ReactNode
 }
@@ -23,7 +23,9 @@ export function CardContainer({heading, description, rightContent, children, Ico
 					)}
 					<div className="space-y-1">
 						<h2 className='font-semibold tracking-wide'>{heading}</h2>
-						<p className="max-w-4xl text-sm text-muted-foreground">{description}</p>
+						{description && (
+							<p className="max-w-4xl text-sm text-muted-foreground">{description}</p>
+						)}
 					</div>
 				</div>
 				{rightContent && <div>{rightContent}</div>}

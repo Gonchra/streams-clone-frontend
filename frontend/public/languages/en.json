@@ -315,6 +315,78 @@
 					"createdAt": "Created at:"
 				}
 			}
+		},
+		"keys": {
+			"header": {
+				"heading": "Stream keys",
+				"description": "Generate a URL and a key for your broadcast"
+			},
+			"url": {
+				"heading": "URL"
+			},
+			"key": {
+				"heading": "Key for stream"
+			},
+			"instructionModal": {
+				"trigger": "Instructions",
+				"heading": "Guide to Setting Up OBS for Live Streaming",
+				"description": "To start sharing your content with an audience, follow this detailed guide on how to connect OBS Studio. It only takes a few steps, and you'll be ready to go live!",
+				"step1Title": "Step 1: Downloading OBS Studio and Generating a Server URL and Stream Key",
+				"step1Description": "To begin your broadcast, you need to obtain two essential items: a Server URL and a Stream Key. Follow these steps:",
+				"downloadObs": "Download OBS Studio",
+				"downloadObsDescription": "Before setting up your stream, download and install the software.",
+				"obsLinkText": "OBS Studio",
+				"copyKeys": "Copy the Server URL and Stream Key",
+				"copyKeysDescription": "Once generated, two fields will appear on the screen: Server URL and Stream Key. Click the copy icons next to each field to save the data to your clipboard.",
+				"step2Title": "Step 2: Configuring OBS Studio",
+				"step2Description": "Now that you have the necessary information, let's configure OBS for your stream:",
+				"openObs": "Open OBS Studio",
+				"openObsDescription": "If you don't have OBS installed yet, download it from the official website and install it. Once launched, the main OBS interface will appear.",
+				"openStreamSettings": "Open stream settings",
+				"openStreamSettingsDescription": "In the top menu, go to 'File' -> 'Settings'. Then, select the 'Stream' tab.",
+				"enterDetails": "Enter your details",
+				"enterDetailsDescription": "Under 'Service', select the 'Custom...' option. Paste the previously copied Server URL into the 'Server' field. Enter your Stream Key into the 'Stream Key' field.",
+				"saveSettings": "Save your settings",
+				"saveSettingsDescription": "Click 'Apply' and then 'OK' to save your changes.",
+				"step3Title": "Step 3: Start streaming",
+				"step3Description": "Once OBS is successfully configured, you are ready to start your live stream:",
+				"startStream": "Start your stream",
+				"startStreamDescription": "Return to the main OBS screen and click the \"Start Streaming\" button.",
+				"monitorStream": "Monitor your stream",
+				"monitorStreamDescription": "Your stream will go live, and you can monitor it both on the platform and within OBS.",
+				"congrats": "Congratulations! You have successfully set up OBS for streaming on our platform. Your audience is looking forward to more exciting moments and content!",
+				"close": "Close"
+			},
+			"createModal": {
+				"trigger": "Generate keys",
+				"heading": "Generate keys",
+				"ingressTypeLabel": "Connection type",
+				"ingressTypeDescription": "Select RTMP for traditional broadcasting or WHIP for WebRTC connections.",
+				"ingressTypePlaceholder": "Select connection type",
+				"submitButton": "Generate",
+				"successMessage": "Input stream created",
+				"errorMessage": "Error creating input stream"
+			}
+		},
+		"chat": {
+			"header": {
+				"heading": "Chat settings",
+				"description": "Here you can manage your chat settings."
+			},
+			"isChatEnabled": {
+				"heading": "Enable chat",
+				"description": "If you enable chat, viewers will be able to send messages in the chat during your broadcast."
+			},
+			"isChatFollowersOnly": {
+				"heading": "Followers-only chat",
+				"description": "If you enable this setting, only your followers will be able to send messages in the chat."
+			},
+			"isChatPremiumFollowersOnly": {
+				"heading": "Premium followers-only chat",
+				"description": "If you enable this setting, only premium followers will be able to send messages in the chat."
+			},
+			"successMessage": "Chat settings updated successfully",
+			"errorMessage": "Error updating chat settings"
 		}
 	},
 	"components": {
@@ -324,6 +396,9 @@
 		"confirmModal": {
 			"cancel": "Cancel",
 			"continue": "Continue"
+		},
+		"copyButton": {
+			"successMessage": "Скопировано"
 		}
 	},
 	"utils": {
