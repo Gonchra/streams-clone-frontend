@@ -387,6 +387,31 @@
 			},
 			"successMessage": "Chat settings updated successfully",
 			"errorMessage": "Error updating chat settings"
+		},
+		"followers": {
+			"header": {
+				"heading": "Followers",
+				"description": "Here is a list of all your followers."
+			},
+			"columns": {
+				"date": "Date",
+				"user": "User",
+				"actions": "Actions",
+				"viewChannel": "View channel"
+			}
+		},
+		"sponsors": {
+			"header": {
+				"heading": "Sponsors",
+				"description": "Here is a list of all your sponsors."
+			},
+			"columns": {
+				"date": "Expiration Date",
+				"user": "User",
+				"plan": "Plan",
+				"actions": "Actions",
+				"viewChannel": "View channel"
+			}
 		}
 	},
 	"components": {
@@ -399,6 +424,9 @@
 		},
 		"copyButton": {
 			"successMessage": "Скопировано"
+		},
+		"dataTable": {
+			"notFound": "Not found"
 		}
 	},
 	"utils": {

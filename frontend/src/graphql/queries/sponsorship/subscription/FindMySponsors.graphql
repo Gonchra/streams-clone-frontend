@@ -1,0 +1,13 @@
+query FindMySponsors {
+    findMySponsors {
+        user {
+            username
+            avatar
+            isVerified
+        }
+        expiresAt
+        plan {
+            title
+        }
+    }
+}

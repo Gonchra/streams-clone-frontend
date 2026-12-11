@@ -387,6 +387,31 @@
 			},
 			"successMessage": "Настройки чата успешно обновлены",
 			"errorMessage": "Ошибка при обновлении настроек чата"
+		},
+		"followers": {
+			"header": {
+				"heading": "Подписчики",
+				"description": "Здесь отображается список всех ваших подписчиков."
+			},
+			"columns": {
+				"date": "Дата",
+				"user": "Пользователь",
+				"actions": "Действия",
+				"viewChannel": "Перейти на канал"
+			}
+		},
+		"sponsors": {
+			"header": {
+				"heading": "Спонсоры",
+				"description": "Здесь отображается список всех ваших спонсоров."
+			},
+			"columns": {
+				"date": "Дата окончания",
+				"user": "Пользователь",
+				"plan": "План",
+				"actions": "Действия",
+				"viewChannel": "Перейти на канал"
+			}
 		}
 	},
 	"components": {
@@ -399,6 +424,9 @@
 		},
 		"copyButton": {
 			"successMessage": "Скопировано"
+		},
+		"dataTable": {
+			"notFound": "Ничего не найдено"
 		}
 	},
 	"utils": {
