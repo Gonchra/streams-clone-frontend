@@ -1,0 +1,9 @@
+query FindMySponsorshipPlans {
+    findMySponsorshipPlans {
+        title
+        description
+        price
+        createdAt
+        id
+    }
+}

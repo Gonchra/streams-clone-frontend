@@ -412,6 +412,55 @@
 				"actions": "Actions",
 				"viewChannel": "View channel"
 			}
+		},
+		"plans": {
+			"header": {
+				"heading": "Premium Plans",
+				"description": "This is where the list of premium plans for your channel is displayed."
+			},
+			"alert": {
+				"heading": "Channel verification required",
+				"description": "To create premium plans, your channel must be verified. You only need 10 subscribers to get the verification badge and unlock access to this feature."
+			},
+			"createForm": {
+				"trigger": "Create plan",
+				"heading": "Create plan",
+				"titleLabel": "Title",
+				"titlePlaceholder": "Premium channel subscription",
+				"titleDescription": "Enter a name for your plan. This name will be visible to your subscribers.",
+				"descriptionLabel": "Description",
+				"descriptionPlaceholder": "Describe what your plan includes",
+				"descriptionDescription": "Describe what your plan includes. This will help your subscribers understand the benefits of the subscription.",
+				"priceLabel": "Price",
+				"priceDescription": "Set the price for your plan. This is the amount users will pay for the subscription.",
+				"submitButton": "Create",
+				"successMessage": "Premium plan created",
+				"errorMessage": "Error creating plan"
+			},
+			"columns": {
+				"date": "Date created",
+				"title": "Title",
+				"price": "Price",
+				"actions": "Actions",
+				"remove": "Remove",
+				"successMessage": "Plan successfully removed",
+				"errorMessage": "Error removing plan"
+			}
+		},
+		"transactions": {
+			"header": {
+				"heading": "Transactions",
+				"description": "This section displays transactions related to channel sponsorships."
+			},
+			"columns": {
+				"date": "Date created",
+				"status": "Status",
+				"success": "Successful",
+				"pending": "Pending",
+				"failed": "Failed",
+				"expired": "Expired",
+				"amount": "Amount"
+			}
 		}
 	},
 	"components": {

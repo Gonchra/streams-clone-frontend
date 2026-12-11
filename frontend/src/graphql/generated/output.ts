@@ -5,7 +5,7 @@
  */
 
 import { useQuery, useMutation, useSubscription } from '@apollo/client/react'
-import { ChangeChatSettingsDocument, ChangeChatSettingsMutation, ChangeChatSettingsMutationVariables, ChangeEmailDocument, ChangeEmailMutation, ChangeEmailMutationVariables, ChangeNotificationSettingsDocument, ChangeNotificationSettingsMutation, ChangeNotificationSettingsMutationVariables, ChangePasswordDocument, ChangePasswordMutation, ChangePasswordMutationVariables, ChangeProfileAvatarDocument, ChangeProfileAvatarMutation, ChangeProfileAvatarMutationVariables, ChangeProfileInfoDocument, ChangeProfileInfoMutation, ChangeProfileInfoMutationVariables, ClearSessionCookieDocument, ClearSessionCookieMutation, ClearSessionCookieMutationVariables, CreateIngressDocument, CreateIngressMutation, CreateIngressMutationVariables, CreateSocialLinkDocument, CreateSocialLinkMutation, CreateSocialLinkMutationVariables, CreateUserDocument, CreateUserMutation, CreateUserMutationVariables, DeactivateAccountDocument, DeactivateAccountMutation, DeactivateAccountMutationVariables, DisableTotpDocument, DisableTotpMutation, DisableTotpMutationVariables, EnableTotpDocument, EnableTotpMutation, EnableTotpMutationVariables, FindCurrentSessionDocument, FindCurrentSessionQuery, FindCurrentSessionQueryVariables, FindMyFollowersDocument, FindMyFollowersQuery, FindMyFollowersQueryVariables, FindMySponsorsDocument, FindMySponsorsQuery, FindMySponsorsQueryVariables, FindNotificationsByUserDocument, FindNotificationsByUserQuery, FindNotificationsByUserQueryVariables, FindNotificationsUnreadCountDocument, FindNotificationsUnreadCountQuery, FindNotificationsUnreadCountQueryVariables, FindProfileDocument, FindProfileQuery, FindProfileQueryVariables, FindRecommendedChannelsDocument, FindRecommendedChannelsQuery, FindRecommendedChannelsQueryVariables, FindSessionsByUserDocument, FindSessionsByUserQuery, FindSessionsByUserQueryVariables, FindSocialLinksDocument, FindSocialLinksQuery, FindSocialLinksQueryVariables, GenerateTotpSecretDocument, GenerateTotpSecretQuery, GenerateTotpSecretQueryVariables, LoginUserDocument, LoginUserMutation, LoginUserMutationVariables, LogoutUserDocument, LogoutUserMutation, LogoutUserMutationVariables, NewPasswordDocument, NewPasswordMutation, NewPasswordMutationVariables, RemoveProfileAvatarDocument, RemoveProfileAvatarMutation, RemoveProfileAvatarMutationVariables, RemoveSessionDocument, RemoveSessionMutation, RemoveSessionMutationVariables, RemoveSocialLinkDocument, RemoveSocialLinkMutation, RemoveSocialLinkMutationVariables, ReorderSocialLinksDocument, ReorderSocialLinksMutation, ReorderSocialLinksMutationVariables, ResetPasswordDocument, ResetPasswordMutation, ResetPasswordMutationVariables, UpdateSocialLinkDocument, UpdateSocialLinkMutation, UpdateSocialLinkMutationVariables, VerifyAccountDocument, VerifyAccountMutation, VerifyAccountMutationVariables } from '@/gql/graphql'
+import { ChangeChatSettingsDocument, ChangeChatSettingsMutation, ChangeChatSettingsMutationVariables, ChangeEmailDocument, ChangeEmailMutation, ChangeEmailMutationVariables, ChangeNotificationSettingsDocument, ChangeNotificationSettingsMutation, ChangeNotificationSettingsMutationVariables, ChangePasswordDocument, ChangePasswordMutation, ChangePasswordMutationVariables, ChangeProfileAvatarDocument, ChangeProfileAvatarMutation, ChangeProfileAvatarMutationVariables, ChangeProfileInfoDocument, ChangeProfileInfoMutation, ChangeProfileInfoMutationVariables, ClearSessionCookieDocument, ClearSessionCookieMutation, ClearSessionCookieMutationVariables, CreateIngressDocument, CreateIngressMutation, CreateIngressMutationVariables, CreateSocialLinkDocument, CreateSocialLinkMutation, CreateSocialLinkMutationVariables, CreateSponsorshipPlanDocument, CreateSponsorshipPlanMutation, CreateSponsorshipPlanMutationVariables, CreateUserDocument, CreateUserMutation, CreateUserMutationVariables, DeactivateAccountDocument, DeactivateAccountMutation, DeactivateAccountMutationVariables, DisableTotpDocument, DisableTotpMutation, DisableTotpMutationVariables, EnableTotpDocument, EnableTotpMutation, EnableTotpMutationVariables, FindCurrentSessionDocument, FindCurrentSessionQuery, FindCurrentSessionQueryVariables, FindMyFollowersDocument, FindMyFollowersQuery, FindMyFollowersQueryVariables, FindMySponsorsDocument, FindMySponsorsQuery, FindMySponsorsQueryVariables, FindMySponsorshipPlansDocument, FindMySponsorshipPlansQuery, FindMySponsorshipPlansQueryVariables, FindMyTransactionsDocument, FindMyTransactionsQuery, FindMyTransactionsQueryVariables, FindNotificationsByUserDocument, FindNotificationsByUserQuery, FindNotificationsByUserQueryVariables, FindNotificationsUnreadCountDocument, FindNotificationsUnreadCountQuery, FindNotificationsUnreadCountQueryVariables, FindProfileDocument, FindProfileQuery, FindProfileQueryVariables, FindRecommendedChannelsDocument, FindRecommendedChannelsQuery, FindRecommendedChannelsQueryVariables, FindSessionsByUserDocument, FindSessionsByUserQuery, FindSessionsByUserQueryVariables, FindSocialLinksDocument, FindSocialLinksQuery, FindSocialLinksQueryVariables, GenerateTotpSecretDocument, GenerateTotpSecretQuery, GenerateTotpSecretQueryVariables, LoginUserDocument, LoginUserMutation, LoginUserMutationVariables, LogoutUserDocument, LogoutUserMutation, LogoutUserMutationVariables, NewPasswordDocument, NewPasswordMutation, NewPasswordMutationVariables, RemoveProfileAvatarDocument, RemoveProfileAvatarMutation, RemoveProfileAvatarMutationVariables, RemoveSessionDocument, RemoveSessionMutation, RemoveSessionMutationVariables, RemoveSocialLinkDocument, RemoveSocialLinkMutation, RemoveSocialLinkMutationVariables, RemoveSponsorshipPlanDocument, RemoveSponsorshipPlanMutation, RemoveSponsorshipPlanMutationVariables, ReorderSocialLinksDocument, ReorderSocialLinksMutation, ReorderSocialLinksMutationVariables, ResetPasswordDocument, ResetPasswordMutation, ResetPasswordMutationVariables, UpdateSocialLinkDocument, UpdateSocialLinkMutation, UpdateSocialLinkMutationVariables, VerifyAccountDocument, VerifyAccountMutation, VerifyAccountMutationVariables } from '@/gql/graphql'
 
 // ============ AUTH ============
 
@@ -70,6 +70,35 @@ export function useResetPasswordMutation(baseOptions?: any) {
  */
 export function useVerifyAccountMutation(baseOptions?: any) {
   return useMutation<VerifyAccountMutation, VerifyAccountMutationVariables>(VerifyAccountDocument, baseOptions)
+}
+
+// ============ PLAN ============
+
+/**
+ * Hook for `CreateSponsorshipPlan` mutation.
+ * @see {@link https://www.apollographql.com/docs/react/data/mutations/}
+ * @param baseOptions - MutationOptions for useMutation.
+ */
+export function useCreateSponsorshipPlanMutation(baseOptions?: any) {
+  return useMutation<CreateSponsorshipPlanMutation, CreateSponsorshipPlanMutationVariables>(CreateSponsorshipPlanDocument, baseOptions)
+}
+
+/**
+ * Hook for `RemoveSponsorshipPlan` mutation.
+ * @see {@link https://www.apollographql.com/docs/react/data/mutations/}
+ * @param baseOptions - MutationOptions for useMutation.
+ */
+export function useRemoveSponsorshipPlanMutation(baseOptions?: any) {
+  return useMutation<RemoveSponsorshipPlanMutation, RemoveSponsorshipPlanMutationVariables>(RemoveSponsorshipPlanDocument, baseOptions)
+}
+
+/**
+ * Hook for `FindMySponsorshipPlans` query.
+ * @see {@link https://www.apollographql.com/docs/react/data/queries/}
+ * @param baseOptions - WatchQueryOptions for useQuery.
+ */
+export function useFindMySponsorshipPlansQuery(baseOptions?: any) {
+  return useQuery<FindMySponsorshipPlansQuery, FindMySponsorshipPlansQueryVariables>(FindMySponsorshipPlansDocument, baseOptions)
 }
 
 // ============ STREAM ============
@@ -314,5 +343,16 @@ export function useFindMyFollowersQuery(baseOptions?: any) {
  */
 export function useFindMySponsorsQuery(baseOptions?: any) {
   return useQuery<FindMySponsorsQuery, FindMySponsorsQueryVariables>(FindMySponsorsDocument, baseOptions)
+}
+
+// ============ TRANSACTION ============
+
+/**
+ * Hook for `FindMyTransactions` query.
+ * @see {@link https://www.apollographql.com/docs/react/data/queries/}
+ * @param baseOptions - WatchQueryOptions for useQuery.
+ */
+export function useFindMyTransactionsQuery(baseOptions?: any) {
+  return useQuery<FindMyTransactionsQuery, FindMyTransactionsQueryVariables>(FindMyTransactionsDocument, baseOptions)
 }
 
